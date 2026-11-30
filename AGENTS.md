@@ -20,7 +20,7 @@
 2. **Поставь скилл.** macOS / Linux: `bash unorouter-agents-kit/install.sh`.
    Windows: скопируй папку `skills/unorouter-subagents` в `%USERPROFILE%\.claude\skills\` и `%USERPROFILE%\.agents\skills\`.
    Дальше `UNO` = `~/.claude/skills/unorouter-subagents/scripts/uno.py` (на Windows — `python` вместо `python3`).
-3. **Ключ.** Если у пользователя нет аккаунта — пусть зарегистрируется на https://unorouter.com, пополнит баланс
+3. **Ключ.** Если у пользователя нет аккаунта — пусть зарегистрируется по ссылке https://unorouter.com/register?aff=RjPc, пополнит баланс
    и создаст ключ на странице Tokens. Затем попроси его выполнить **в своём терминале** (не через тебя):
    `python3 ~/.claude/skills/unorouter-subagents/scripts/uno.py setup`
    и дождись его слова «готово».
