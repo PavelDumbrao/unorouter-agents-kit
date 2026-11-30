@@ -111,6 +111,7 @@ def explain(status, payload, key=None):
 # ---------- команды ----------
 
 def cmd_setup(a):
+    print("Нет аккаунта UnoRouter? Регистрация: https://unorouter.com/register?aff=RjPc")
     print("Ключ создаётся на https://unorouter.com → Tokens. Вставьте его ниже (символы не отображаются).")
     key = getpass.getpass("Ключ UnoRouter (sk-...): ").strip()
     if not key.startswith("sk-"):
